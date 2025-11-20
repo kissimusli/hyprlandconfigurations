@@ -1,0 +1,17 @@
+* {
+    bg0:    #1A2B2F;   /* Deep teal background */
+    bg1:    #214044;   /* Darker accent */
+    bg2:    #2D5C61CC; /* Muted teal with some transparency */
+    bg3:    #4DB6ACF2; /* Bright teal highlight */
+
+    fg0:    #E0F2F1;   /* Light teal-tinged foreground */
+    fg1:    #2D5C61CC;   /* Near-white for highest contrast */
+    fg2:    #E0F2F1;   /* Reused for consistency */
+    fg3:    #2E5E61;   /* Muted teal for secondary text */
+}
+
+@import "template/rounded-template.rasi"
+
+element selected {
+    text-color: #EFAB32;
+}
